@@ -6,7 +6,7 @@ redirect_from:
  - /download/
 ---
 
-Current Release - 1.88 - 6 August 2026
+Current Release - 1.89 - 16 December 2026
 ======================================
 
 See also [What's
@@ -14,16 +14,10 @@ new](https://github.com/biopython/biopython/blob/master/NEWS.rst).
 
 ### Files
 
-#### Biopython 1.88
+#### Biopython 1.89
 
-<!-- Hit a size limit on DIST with GitHub Pages...
--   [biopython-1.88.tar.gz](http://biopython.org/DIST/biopython-1.88.tar.gz)
-    19Mb -- Source Tarball
--   [biopython-1.88.zip](http://biopython.org/DIST/biopython-1.88.zip)
-    21Mb -- Source Zip File
--->
--   [Source release and pre-compiled wheel files on PyPI](https://pypi.python.org/pypi/biopython/1.88)
--   [Documentation](https://biopython.org/docs/1.87/)
+-   [Biopython 1.89 on PyPI](https://pypi.python.org/pypi/biopython/1.89) (16 December 2026)
+-   [Documentation](https://biopython.org/docs/1.88/)
 
 ### Installation Instructions
 
@@ -134,6 +128,15 @@ Recent releases of Biopython require NumPy (and not Numeric).
 Version 1.76 is the last release to support Python 2.7 and 3.5,
 all later releases require Python 3:
 
+
+#### Biopython 1.88
+
+<!-- Hit a size limit on DIST with GitHub Pages, can't mirror here anymore -->
+
+-   [Biopython 1.88 on PyPI](https://pypi.python.org/pypi/biopython/1.88) (6 August 2026)
+-   [Documentation](https://biopython.org/docs/1.88/)
+
+<!-- Hit a size limit on DIST with GitHub Pages, can't mirror here anymore -->
 
 -   [biopython-1.87.tar.gz](http://biopython.org/DIST/biopython-1.87.tar.gz)
     19Mb -- Source Tarball (30 March 2026)
